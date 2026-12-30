@@ -1,4 +1,4 @@
-const CACHE_NAME='mylife-journey-quest-1-4-0';
+const CACHE_NAME='mylife-integrated-adventure-1-5-0';
 const APP_SHELL=[
   './','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png',
   './assets/coast-village.webp','./assets/memory-forest.webp',
