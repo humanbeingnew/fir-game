@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "MY LIFE: THE JOURNEY",
+  "short_name": "MY LIFE",
+  "description": "현실의 목표를 퀘스트로 바꾸고 나만의 세계를 성장시키는 개인 여정 RPG",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1220",
+  "theme_color": "#101a2c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
