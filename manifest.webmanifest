@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "MY LIFE: THE JOURNEY",
+  "name": "MY LIFE: THE LAST STARLIGHT",
   "short_name": "MY LIFE",
-  "description": "현실의 목표를 퀘스트로 바꾸고 나만의 세계를 성장시키는 개인 여정 RPG",
+  "description": "현실의 퀘스트가 별빛이 되는 스토리 중심 인생 RPG",
   "lang": "ko-KR",
   "start_url": "./",
   "scope": "./",
